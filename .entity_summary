@@ -1,0 +1,9 @@
+- Zimmer (zimmer): zimmer_nummer[string/text], zimmer_bezeichnung[string/text], zimmer_typ[lookup/select], zimmer_kapazitaet[number], zimmer_beschreibung[string/textarea]
+- Leistungen & Medikamente (leistungen_&_medikamente): leistung_bezeichnung[string/text], leistung_kategorie[lookup/radio], leistung_beschreibung[string/textarea], leistung_preis[number]
+- Kunden (kunden): kunde_vorname[string/text], kunde_nachname[string/text], kunde_telefon[string/tel], kunde_email[string/email], kunde_strasse[string/text], kunde_hausnummer[string/text], kunde_plz[string/text], kunde_ort[string/text], kunde_notizen[string/textarea]
+- Tiere (tiere): tier_name[string/text], tier_art[lookup/select], tier_rasse[string/text], tier_geburtsdatum[date/date], tier_geschlecht[lookup/radio], tier_farbe[string/text], tier_besonderheiten[string/textarea], tier_besitzer[applookup/select]
+  → tier_besitzer links to app_id 6a05a80819f0d1fbba1dc88b
+- Aufenthalte (aufenthalte): aufenthalt_tier[applookup/select], aufenthalt_ankunft[date/datetimeminute], aufenthalt_abreise[date/datetimeminute], aufenthalt_zimmer[applookup/select], aufenthalt_leistungen[applookup/select], aufenthalt_behandlung[string/textarea], aufenthalt_gesamtkosten[number], aufenthalt_notizen[string/textarea]
+  → aufenthalt_tier links to app_id 6a05a80912cb08f6ed92b8a0
+  → aufenthalt_zimmer links to app_id 6a05a7fd0d3f7bd9bcf89818
+  → aufenthalt_leistungen links to app_id 6a05a80763a5a56e92842c14

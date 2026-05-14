@@ -1,0 +1,85 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "zimmer",
+      "app_id": "6a05a7fd0d3f7bd9bcf89818",
+      "path": "/rest/apps/6a05a7fd0d3f7bd9bcf89818/records",
+      "allowed_fields": [
+        "zimmer_nummer",
+        "zimmer_bezeichnung",
+        "zimmer_typ",
+        "zimmer_kapazitaet",
+        "zimmer_beschreibung"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Zimmer — Formular"
+    },
+    {
+      "entity": "leistungen_&_medikamente",
+      "app_id": "6a05a80763a5a56e92842c14",
+      "path": "/rest/apps/6a05a80763a5a56e92842c14/records",
+      "allowed_fields": [
+        "leistung_bezeichnung",
+        "leistung_kategorie",
+        "leistung_beschreibung",
+        "leistung_preis"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Leistungen & Medikamente — Formular"
+    },
+    {
+      "entity": "kunden",
+      "app_id": "6a05a80819f0d1fbba1dc88b",
+      "path": "/rest/apps/6a05a80819f0d1fbba1dc88b/records",
+      "allowed_fields": [
+        "kunde_vorname",
+        "kunde_nachname",
+        "kunde_telefon",
+        "kunde_email",
+        "kunde_strasse",
+        "kunde_hausnummer",
+        "kunde_plz",
+        "kunde_ort",
+        "kunde_notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Kunden — Formular"
+    },
+    {
+      "entity": "tiere",
+      "app_id": "6a05a80912cb08f6ed92b8a0",
+      "path": "/rest/apps/6a05a80912cb08f6ed92b8a0/records",
+      "allowed_fields": [
+        "tier_name",
+        "tier_art",
+        "tier_rasse",
+        "tier_geburtsdatum",
+        "tier_geschlecht",
+        "tier_farbe",
+        "tier_besonderheiten"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Tiere — Formular"
+    },
+    {
+      "entity": "aufenthalte",
+      "app_id": "6a05a809d7bdfe80e0a8eab7",
+      "path": "/rest/apps/6a05a809d7bdfe80e0a8eab7/records",
+      "allowed_fields": [
+        "aufenthalt_ankunft",
+        "aufenthalt_abreise",
+        "aufenthalt_behandlung",
+        "aufenthalt_gesamtkosten",
+        "aufenthalt_notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Aufenthalte — Formular"
+    }
+  ]
+}
