@@ -6,7 +6,6 @@ import { ErrorBoundary } from '@/components/ErrorBoundary';
 import { ErrorBusProvider } from '@/components/ErrorBus';
 import { Layout } from '@/components/Layout';
 import DashboardOverview from '@/pages/DashboardOverview';
-import { WorkflowPlaceholders } from '@/components/WorkflowPlaceholders';
 import AdminPage from '@/pages/AdminPage';
 import ZimmerPage from '@/pages/ZimmerPage';
 import LeistungenMedikamentePage from '@/pages/LeistungenMedikamentePage';
@@ -21,6 +20,8 @@ import PublicFormAufenthalte from '@/pages/public/PublicForm_Aufenthalte';
 // <public:imports>
 // </public:imports>
 // <custom:imports>
+const TierAufnahmePage = lazy(() => import('@/pages/intents/TierAufnahmePage'));
+const AufenthaltAbschlussPage = lazy(() => import('@/pages/intents/AufenthaltAbschlussPage'));
 // </custom:imports>
 
 export default function App() {
@@ -38,7 +39,7 @@ export default function App() {
               {/* <public:routes> */}
               {/* </public:routes> */}
               <Route element={<Layout />}>
-                <Route index element={<><div className="mb-8"><WorkflowPlaceholders /></div><DashboardOverview /></>} />
+                <Route index element={<DashboardOverview />} />
                 <Route path="zimmer" element={<ZimmerPage />} />
                 <Route path="leistungen-&-medikamente" element={<LeistungenMedikamentePage />} />
                 <Route path="kunden" element={<KundenPage />} />
@@ -46,6 +47,8 @@ export default function App() {
                 <Route path="aufenthalte" element={<AufenthaltePage />} />
                 <Route path="admin" element={<AdminPage />} />
                 {/* <custom:routes> */}
+                <Route path="intents/tier-aufnahme" element={<Suspense fallback={null}><TierAufnahmePage /></Suspense>} />
+                <Route path="intents/aufenthalt-abschluss" element={<Suspense fallback={null}><AufenthaltAbschlussPage /></Suspense>} />
                 {/* </custom:routes> */}
               </Route>
             </Routes>
