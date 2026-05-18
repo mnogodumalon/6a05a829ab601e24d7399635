@@ -27,8 +27,6 @@ export default function DashboardOverview() {
     loading, error, fetchAll,
   } = useDashboardData();
 
-  const enrichedAufenthalte = enrichAufenthalte(aufenthalte, { tiereMap, zimmerMap, leistungenMedikamenteMap });
-
   // ALL hooks before early returns!
   const [dialogMode, setDialogMode] = useState<DialogMode>(null);
   const [editAufenthalt, setEditAufenthalt] = useState<Aufenthalte | null>(null);
@@ -37,6 +35,11 @@ export default function DashboardOverview() {
   const [filterStatus, setFilterStatus] = useState<'alle' | 'belegt' | 'frei'>('alle');
 
   const today = new Date().toISOString().slice(0, 16);
+
+  const enrichedAufenthalte = useMemo(
+    () => enrichAufenthalte(aufenthalte, { tiereMap, zimmerMap, leistungenMedikamenteMap }),
+    [aufenthalte, tiereMap, zimmerMap, leistungenMedikamenteMap]
+  );
 
   // Active stays: no departure or departure in future
   const activeAufenthalte = useMemo(() => {
